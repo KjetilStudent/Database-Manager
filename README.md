@@ -1,4 +1,4 @@
-Database Manager  
+# Database Manager  
 
 This database manager uses object-oriented programming - specifically the Strategy and Observer patterns - to create python APIs for various database management systems (DBMS) and manage them with one function. 
 It currently supports basic CRUD (Create Read Update Delete) operations, and four NoSQL DBMS - Redis, Cassandra<sup>1</sup>, MongoDB, and Neo4j. It can easily be expanded to support more functions and DBMS types.  
